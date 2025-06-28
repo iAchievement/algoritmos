@@ -1,4 +1,4 @@
-# Pointless Image To CSS Converter
+# weakauras
 
 You suck at CSS but want to impress your friends anyway?
 This PHP class converts an image to thousands of CSS lines of box-shadow properties. It's totally pointless... but life is pointless...
@@ -15,7 +15,7 @@ Create a [composer.json](https://getcomposer.org/) file with:
 
     {
        "require": {
-           "jaysalvat/image2css": "~1.0"
+           "jaysalvat/weakauras": "~1.0"
        }
     }
 
@@ -26,7 +26,7 @@ And run [Composer](https://getcomposer.org/) to install Silex
 
 ## Example:
 
-    $img = new \Image2Css\Converter("monalisa.jpg");
+    $img = new \weakauras\Converter("monalisa.jpg");
     $img->setWidth(200);
     $img->setPixelSize(4);
     $img->setBlur(4);
